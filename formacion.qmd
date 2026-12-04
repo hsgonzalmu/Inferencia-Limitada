@@ -1,0 +1,81 @@
+---
+pagetitle: "Formación · Inference Ltda."
+---
+
+```{=html}
+<section class="page-hero">
+  <span class="eyebrow">Formación</span>
+  <h1>Aprende a programar, y a programar con IA</h1>
+  <p>Clases prácticas, con tus propios datos, para personas y equipos que quieren ser autónomos.</p>
+</section>
+
+<div class="card-grid" style="margin-bottom: 3rem;">
+  <div class="feature-card">
+    <div class="icon-badge"><i class="bi bi-code-slash"></i></div>
+    <h3>Programación</h3>
+    <p>Fundamentos de R y Python orientados al análisis de datos.</p>
+    <ul>
+      <li>Importar, limpiar y transformar datos</li>
+      <li>Visualización y reportes reproducibles</li>
+      <li>Buenas prácticas y proyectos</li>
+    </ul>
+  </div>
+  <div class="feature-card">
+    <div class="icon-badge"><i class="bi bi-lightbulb"></i></div>
+    <h3>Uso de IA</h3>
+    <p>Cómo usar asistentes de IA en el trabajo diario, de forma segura y efectiva.</p>
+    <ul>
+      <li>Escribir buenas instrucciones (prompts)</li>
+      <li>Analizar documentos y planillas</li>
+      <li>Límites, privacidad y verificación</li>
+    </ul>
+  </div>
+  <div class="feature-card">
+    <div class="icon-badge"><i class="bi bi-robot"></i></div>
+    <h3>Programar con IA</h3>
+    <p>Trabaja junto a un asistente de IA para escribir, revisar y explicar código.</p>
+    <ul>
+      <li>Flujo de trabajo con Claude en tu editor</li>
+      <li>Desde la idea al análisis terminado</li>
+      <li>Revisar y validar lo que genera la IA</li>
+    </ul>
+  </div>
+</div>
+
+<section class="section section-alt">
+  <div class="section-title">
+    <span class="eyebrow">Herramientas</span>
+    <h2>Trabajamos con herramientas abiertas y modernas</h2>
+    <p>Elige el entorno con el que te sientas más cómodo.</p>
+  </div>
+  <div class="stack">
+    <span><i class="bi bi-window"></i> Positron</span>
+    <span><i class="bi bi-window"></i> RStudio</span>
+    <span><i class="bi bi-window"></i> VS Code</span>
+    <span><i class="bi bi-stars"></i> Claude</span>
+    <span><i class="bi bi-braces"></i> R</span>
+    <span><i class="bi bi-braces"></i> Python</span>
+    <span><i class="bi bi-journal-code"></i> Quarto</span>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-title">
+    <span class="eyebrow">Modalidades</span>
+    <h2>A tu medida</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><h4>Clases individuales</h4><p>Ritmo propio y contenidos según tus objetivos.</p></div>
+    <div class="step"><h4>Talleres para equipos</h4><p>Capacitación en tu empresa, con tus datos y tus problemas reales.</p></div>
+    <div class="step"><h4>Acompañamiento</h4><p>Sesiones de apoyo mientras desarrollas tu propio proyecto.</p></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0;">
+  <div class="cta">
+    <h2>¿Quieres aprender?</h2>
+    <p>Escríbenos y armamos un plan según tu nivel y tus objetivos.</p>
+    <a class="btn-pill btn-light-pill" href="contacto.html">Quiero clases</a>
+  </div>
+</section>
+```

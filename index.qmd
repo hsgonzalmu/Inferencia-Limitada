@@ -1,0 +1,85 @@
+---
+pagetitle: "Inference Ltda. · Decisiones con datos"
+---
+
+```{=html}
+<section class="hero">
+  <span class="eyebrow">Análisis de datos · Automatización · IA</span>
+  <h1>Convertimos tus datos en <span class="accent">decisiones claras</span></h1>
+  <p class="lead">Ayudamos a pymes, emprendedores y personas a ordenar sus números, automatizar sus reportes y aprovechar la inteligencia artificial, sin complicaciones.</p>
+  <a class="btn-pill btn-light-pill" href="contacto.html">Agenda una conversación</a>
+  <a class="btn-pill btn-ghost-pill" href="servicios.html">Ver servicios</a>
+  <div class="hero-stats">
+    <div><strong>5</strong>líneas de servicio</div>
+    <div><strong>R · Python</strong>herramientas abiertas</div>
+    <div><strong>IA</strong>aplicada a tu negocio</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-title">
+    <span class="eyebrow">Qué hacemos</span>
+    <h2>Soluciones para cada parte de tu negocio</h2>
+    <p>Desde controlar la caja hasta saber cómo te comparas con tu industria.</p>
+  </div>
+  <div class="card-grid">
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-cash-coin"></i></div>
+      <h3>Finanzas y control de gestión</h3>
+      <p>Sabe cuánto ganas, cuánto debes y cuánto te deben.</p>
+      <span class="tag">Rentabilidad por cliente</span><span class="tag">Caja</span><span class="tag">CxP / CxC</span><span class="tag">Ventas</span>
+    </div>
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-box-seam"></i></div>
+      <h3>Inventario y operaciones</h3>
+      <p>El producto correcto, en la cantidad correcta, en el momento correcto.</p>
+      <span class="tag">Gestión de stock</span><span class="tag">Quiebres</span><span class="tag">Tarjeta de existencia</span>
+    </div>
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-bar-chart-line"></i></div>
+      <h3>Inteligencia de mercado</h3>
+      <p>Mira más allá de tu empresa: industria, precios y tendencias.</p>
+      <span class="tag">Benchmark</span><span class="tag">IPC</span><span class="tag">Inmobiliario</span><span class="tag">ANAC</span>
+    </div>
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-file-earmark-bar-graph"></i></div>
+      <h3>Reportes y automatización</h3>
+      <p>Reportes que se actualizan solos, para que dediques tu tiempo a decidir.</p>
+      <span class="tag">Análisis de datos</span><span class="tag">Reportes automáticos</span><span class="tag">Normativos</span>
+    </div>
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-stars"></i></div>
+      <h3>IA aplicada</h3>
+      <p>Dashboards y análisis potenciados con inteligencia artificial.</p>
+      <span class="tag">Dashboards con IA</span><span class="tag">Análisis con IA</span>
+    </div>
+    <div class="feature-card">
+      <div class="icon-badge"><i class="bi bi-mortarboard"></i></div>
+      <h3>Formación</h3>
+      <p>Clases de programación y de cómo programar con IA en R y Python.</p>
+      <span class="tag">Programación</span><span class="tag">Uso de IA</span><span class="tag">Programar con IA</span>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="section-title">
+    <span class="eyebrow">Cómo trabajamos</span>
+    <h2>Simple, cercano y con resultados</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><h4>Conversamos</h4><p>Entendemos tu negocio, tus datos y qué decisiones necesitas tomar.</p></div>
+    <div class="step"><h4>Diagnosticamos</h4><p>Revisamos tus planillas y sistemas y proponemos una solución a tu medida.</p></div>
+    <div class="step"><h4>Construimos</h4><p>Desarrollamos reportes, dashboards y modelos, con entregas cortas y frecuentes.</p></div>
+    <div class="step"><h4>Acompañamos</h4><p>Te enseñamos a usarlo y lo mantenemos al día a medida que tu negocio crece.</p></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="cta">
+    <h2>¿Tus datos están en mil planillas?</h2>
+    <p>Cuéntanos qué necesitas y te proponemos una primera solución, sin compromiso.</p>
+    <a class="btn-pill btn-light-pill" href="contacto.html">Hablemos</a>
+  </div>
+</section>
+```

@@ -1,0 +1,21 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$primary:   #4338ca;
+$secondary: #0f766e;
+$success:   #14b8a6;
+$body-color: #1e293b;
+$link-color: $primary;
+$border-radius: .75rem;
+
+$navbar-bg: #ffffff;
+$navbar-fg: #1e293b;
+$navbar-hl: $primary;
+$footer-bg: #0f172a;
+$footer-fg: #cbd5e1;
+
+/*-- scss:rules --*/
+.navbar { box-shadow: 0 1px 0 rgba(15, 23, 42, .08); }
+.navbar-title { font-weight: 800; letter-spacing: -.02em; }
+h1, h2, h3 { font-weight: 800; letter-spacing: -.025em; }

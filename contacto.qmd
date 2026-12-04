@@ -1,0 +1,51 @@
+---
+pagetitle: "Contacto · Inference Ltda."
+---
+
+```{=html}
+<section class="page-hero">
+  <span class="eyebrow">Contacto</span>
+  <h1>Conversemos sobre tus datos</h1>
+  <p>Cuéntanos qué necesitas y te respondemos a la brevedad.</p>
+</section>
+
+<div class="contact-grid">
+  <div>
+    <div class="feature-card" style="margin-bottom: 1.5rem; height: auto;">
+      <div class="icon-badge"><i class="bi bi-envelope"></i></div>
+      <h3>Correo</h3>
+      <p><a href="mailto:contacto@inference.cl">contacto@inference.cl</a></p>
+    </div>
+    <div class="feature-card" style="height: auto;">
+      <div class="icon-badge"><i class="bi bi-calendar-check"></i></div>
+      <h3>Primera reunión sin costo</h3>
+      <p>Una conversación de 30 minutos para entender tu caso y proponerte un camino.</p>
+    </div>
+  </div>
+
+  <!-- Reemplazar TU_ID_FORMSPREE por el ID real (https://formspree.io) para recibir los mensajes -->
+  <form class="contact-form feature-card" action="https://formspree.io/f/TU_ID_FORMSPREE" method="POST">
+    <label for="nombre">Nombre</label>
+    <input class="form-control" id="nombre" name="nombre" type="text" required>
+
+    <label for="email">Correo</label>
+    <input class="form-control" id="email" name="email" type="email" required>
+
+    <label for="interes">Me interesa</label>
+    <select class="form-select" id="interes" name="interes">
+      <option>Finanzas y control de gestión</option>
+      <option>Inventario y operaciones</option>
+      <option>Inteligencia de mercado</option>
+      <option>Análisis de datos y reportes</option>
+      <option>IA aplicada</option>
+      <option>Formación</option>
+      <option>Otro</option>
+    </select>
+
+    <label for="mensaje">Mensaje</label>
+    <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+
+    <button class="btn-pill btn-primary-pill" type="submit" style="border: none;">Enviar mensaje</button>
+  </form>
+</div>
+```

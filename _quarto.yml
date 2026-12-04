@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: docs
+
+lang: es
+
+website:
+  title: "Inference Ltda."
+  description: "Análisis de datos, reportes automáticos e inteligencia artificial para tomar mejores decisiones."
+  favicon: assets/logo.svg
+  page-navigation: false
+  navbar:
+    logo: assets/logo.svg
+    title: "Inference"
+    right:
+      - text: "Inicio"
+        href: index.qmd
+      - text: "Servicios"
+        href: servicios.qmd
+      - text: "Formación"
+        href: formacion.qmd
+      - text: "Contacto"
+        href: contacto.qmd
+  page-footer:
+    left: "© 2026 Inference Ltda. · Decisiones con datos, sin complicaciones."
+    right:
+      - text: "Contacto"
+        href: contacto.qmd
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme.scss]
+    css: assets/styles.css
+    toc: false
+    page-layout: full
+    title-block-banner: false

@@ -1,0 +1,99 @@
+---
+pagetitle: "Servicios · Inference Ltda."
+---
+
+```{=html}
+<section class="page-hero">
+  <span class="eyebrow">Servicios</span>
+  <h1>Todo lo que podemos hacer por tus datos</h1>
+  <p>Elige una línea o combínalas. Cada proyecto se adapta al tamaño y a las necesidades de tu negocio.</p>
+</section>
+
+<div style="padding: 0 1.5rem;">
+
+<div class="service-block" id="finanzas">
+  <div class="icon-badge"><i class="bi bi-cash-coin"></i></div>
+  <div>
+    <h2>Finanzas y control de gestión</h2>
+    <p>Ordenamos tus números para que sepas, en todo momento, cómo está tu negocio.</p>
+    <div class="service-items">
+      <div class="service-item"><strong>Rentabilidad por cliente</strong><span>Descubre qué clientes generan valor y cuáles te cuestan dinero.</span></div>
+      <div class="service-item"><strong>Cuentas por pagar y por cobrar</strong><span>Vencimientos, morosidad y alertas para no perder el control.</span></div>
+      <div class="service-item"><strong>Control de caja</strong><span>Flujo de caja diario y proyectado, sin sorpresas.</span></div>
+      <div class="service-item"><strong>Control de ventas</strong><span>Ventas por producto, vendedor, canal y período.</span></div>
+      <div class="service-item"><strong>Finanzas personales</strong><span>Presupuesto y seguimiento de gastos para personas y familias.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="service-block" id="inventario">
+  <div class="icon-badge"><i class="bi bi-box-seam"></i></div>
+  <div>
+    <h2>Inventario y operaciones</h2>
+    <p>Evita tanto el exceso de stock como la venta perdida por falta de producto.</p>
+    <div class="service-items">
+      <div class="service-item"><strong>Gestión de inventario</strong><span>Rotación, valorización y clasificación ABC de tus productos.</span></div>
+      <div class="service-item"><strong>Gestión de stock de productos</strong><span>Puntos de reposición y stock de seguridad por producto.</span></div>
+      <div class="service-item"><strong>Quiebre de stock</strong><span>Detección y alertas tempranas de quiebres, con su impacto en ventas.</span></div>
+      <div class="service-item"><strong>Tarjeta de existencia</strong><span>Registro de entradas, salidas y saldos valorizados por producto.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="service-block" id="mercado">
+  <div class="icon-badge"><i class="bi bi-bar-chart-line"></i></div>
+  <div>
+    <h2>Inteligencia de mercado</h2>
+    <p>Datos públicos y de industria, procesados para que entiendas tu entorno.</p>
+    <div class="service-items">
+      <div class="service-item"><strong>Benchmark de industria</strong><span>Compara tus indicadores con los de tu sector.</span></div>
+      <div class="service-item"><strong>IPC e indicadores económicos</strong><span>Seguimiento de inflación y su efecto en tus precios y costos.</span></div>
+      <div class="service-item"><strong>Mercado inmobiliario</strong><span>Precios, oferta y tendencias por comuna y tipo de propiedad.</span></div>
+      <div class="service-item"><strong>Mercado automotriz (ANAC)</strong><span>Ventas de vehículos por marca, segmento y período.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="service-block" id="reportes">
+  <div class="icon-badge"><i class="bi bi-file-earmark-bar-graph"></i></div>
+  <div>
+    <h2>Análisis de datos y reportes</h2>
+    <p>De la planilla manual al reporte que se genera y envía solo.</p>
+    <div class="service-items">
+      <div class="service-item"><strong>Análisis de datos</strong><span>Respuestas concretas a preguntas de negocio, con datos.</span></div>
+      <div class="service-item"><strong>Reportes automáticos</strong><span>Informes en PDF, web o Excel que se actualizan con tus datos.</span></div>
+      <div class="service-item"><strong>Reportes normativos</strong><span>Reportes regulatorios consistentes, trazables y a tiempo.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="service-block" id="ia">
+  <div class="icon-badge"><i class="bi bi-stars"></i></div>
+  <div>
+    <h2>IA aplicada</h2>
+    <p>Inteligencia artificial útil y práctica, al servicio de tus decisiones.</p>
+    <div class="service-items">
+      <div class="service-item"><strong>Dashboards con IA</strong><span>Tableros interactivos que puedes consultar en lenguaje natural.</span></div>
+      <div class="service-item"><strong>Análisis de datos con IA</strong><span>Exploración, resúmenes y hallazgos más rápidos con IA.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="service-block" id="formacion">
+  <div class="icon-badge"><i class="bi bi-mortarboard"></i></div>
+  <div>
+    <h2>Formación</h2>
+    <p>Clases para que tú y tu equipo sean autónomos con sus datos. <a href="formacion.html">Ver detalle →</a></p>
+  </div>
+</div>
+
+</div>
+
+<section class="section">
+  <div class="cta">
+    <h2>¿No ves exactamente lo que necesitas?</h2>
+    <p>Cuéntanos tu problema: lo más probable es que tenga solución con datos.</p>
+    <a class="btn-pill btn-light-pill" href="contacto.html">Escríbenos</a>
+  </div>
+</section>
+```
